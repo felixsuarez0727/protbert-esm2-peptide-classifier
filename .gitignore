@@ -1,0 +1,45 @@
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env/
+env/
+.venv/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+
+# PyCharm
+.idea/
+
+# Model files
+*.pt
+*.pth
+*.ckpt
+
+
+# Environment variables
+.env
+.env.*
+
+# MacOS
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Others
+*.bak
+*.tmp
+
+# Ignore data and model outputs
+data/
+!data/README.md
+outputs/
+!outputs/README.md
